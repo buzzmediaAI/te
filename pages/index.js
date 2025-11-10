@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import Head from 'next/head';
+import Link from 'next/link';
 import SettingsPanel from '../components/SettingsPanel';
 import PreviewPanel from '../components/PreviewPanel';
 import PromptInput from '../components/PromptInput';
@@ -80,12 +81,22 @@ export default function Home() {
         {/* ヘッダー */}
         <header className="bg-white shadow-sm">
           <div className="max-w-7xl mx-auto px-4 py-6 sm:px-6 lg:px-8">
-            <h1 className="text-3xl font-bold text-gray-900">
-              2Dアバタージェネレーター
-            </h1>
-            <p className="mt-1 text-sm text-gray-600">
-              AI (Gemini API) で自分だけのアバターを生成しよう
-            </p>
+            <div className="flex justify-between items-center">
+              <div>
+                <h1 className="text-3xl font-bold text-gray-900">
+                  2Dアバタージェネレーター
+                </h1>
+                <p className="mt-1 text-sm text-gray-600">
+                  AI (Gemini API) で自分だけのアバターを生成しよう
+                </p>
+              </div>
+              <Link
+                href="/business-cards"
+                className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-medium transition-colors"
+              >
+                名刺管理
+              </Link>
+            </div>
           </div>
         </header>
 
